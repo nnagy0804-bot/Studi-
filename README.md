@@ -1,2 +1,7 @@
 # Studi-
-Mászkáj készíst műsort
+Mászkáj 
+vezéreld a sznfalakat,,,,,, akár meg is nyithatod 
+készíts műsort 
+@mtvastudio1 ,,,,,   / ☆ >< <>  |》《■}□□
+
+
